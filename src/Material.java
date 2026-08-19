@@ -8,7 +8,7 @@ public abstract class Material implements Catalogable{
         this.codigoUnico = codigoUnico;
         this.titulo = titulo;
         this.anioPublicacion = anioPublicacion;
-        this.esPrestable = true;
+        this.esPrestable = esPrestable;
     }
 
     public abstract String getTipo();
